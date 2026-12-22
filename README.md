@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Vũ Xuân Dương: Robotics &amp; AI R&amp;D Engineer and full-stack web developer">
+  <img src="assets/hero-robot.svg" width="100%" alt="Vũ Xuân Dương: Robotics &amp; AI R&amp;D Engineer and full-stack web developer">
 </p>
 
 <p align="center">
